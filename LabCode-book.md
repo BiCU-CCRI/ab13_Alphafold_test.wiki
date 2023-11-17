@@ -1,1 +1,2 @@
-Here will be the log of actions
+Here is the log of actions
+
